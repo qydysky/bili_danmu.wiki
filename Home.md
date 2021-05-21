@@ -1,1 +1,1 @@
-Welcome to the bili_danmu wiki!
+更新记录
