@@ -1,2 +1,4 @@
-## 更新记录
-其他说明见[README](https://github.com/qydysky/bili_danmu/blob/master/README.md)
+[少年Pi的直播回放](https://r.qydysky.org/bili)
+
+### 收藏
+[mite](https://r.qydysky.org/bili/?ref=221/mite/)
