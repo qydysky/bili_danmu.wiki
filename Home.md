@@ -10,5 +10,5 @@
 #### MC
 2025-04-14 ~ 2025-04-22 [脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
 
-2025-01-03 ~ ????-??-?? [mite](https://r.qydysky.org/bili/?ref=221/mite/)
+2025-01-03 ~ XXXX-XX-XX [mite](https://r.qydysky.org/bili/?ref=221/mite/)
 
