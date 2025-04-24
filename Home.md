@@ -10,5 +10,20 @@
 #### MC
 2025-04-14 ~ 2025-04-22 [脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
 
+精彩切片：
+[愚人节视频成真了](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-20_17_02-92613-10000-9d9730-6s5&format=mp4&st=7.5m&dur=10.5m)
+[做人的小曲](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-21_17_02-92613-10000-9d9730-4wh&format=mp4&st=18.5m&dur=1.5m)
+[快闪开我按错了](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-21_17_02-92613-10000-9d9730-4wh&format=mp4&st=24.5m&dur=5.5m)
+[不好,我在飞机上MAN!](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_15-21_04_38-92613-10000-9d9730-66r&format=mp4&st=32.5m&dur=12.5m)
+[猫一定是想陪主人,也没有](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_15-23_04_38-92613-10000-9d9730-ioq&format=mp4&st=1.5m&dur=1.5m)
+[我的猫!API](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_16-00_04_38-92613-10000-9d9730-5yw&format=mp4&st=13.5m&dur=14.5m)
+[借我点火用用](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_16-00_04_38-92613-10000-9d9730-5yw&format=mp4&st=27.5m&dur=1.5m)
+[肉哥like](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_17-20_29_29-92613-10000-9d9730-8oa&format=mp4&st=12.5m&dur=1.5m)
+[卧槽蟑螂](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_18-00_29_29-92613-10000-9d9730-m0s&format=mp4&st=38.5m&dur=1.5m)
+[api的宝玉](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_19-20_16_47-92613-10000-9d9730-lji&format=mp4&st=34.5m&dur=1.5m)
+[我略懂一些体术](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_21-20_52_44-92613-10000-9d9730-x44&format=flv&st=34.5m&dur=4.5m)
+[释放忍术](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_20-22_05_43-92613-10000-9d9730-tc2&format=mp4&st=12.5m&dur=1.5m)
+[被榨干了♥️](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_20-22_05_43-92613-10000-9d9730-tc2&format=mp4&st=4.5m&dur=6.5m)
+
 2025-01-03 ~ XXXX-XX-XX [mite](https://r.qydysky.org/bili/?ref=221/mite/)
 
