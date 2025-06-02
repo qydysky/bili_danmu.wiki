@@ -7,8 +7,7 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
-#### MC
-2025-04-14 ~ 2025-04-22 [脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
+2025-04-14 ~ 2025-04-22 [MC 脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
 
 精彩切片：
 [愚人节视频成真了](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-20_17_02-92613-10000-9d9730-6s5&format=mp4&st=7.5m&dur=10.5m)
@@ -25,5 +24,6 @@
 [释放忍术](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_20-22_05_43-92613-10000-9d9730-tc2&format=mp4&st=12.5m&dur=1.5m)
 [被榨干了♥️](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_20-22_05_43-92613-10000-9d9730-tc2&format=mp4&st=4.5m&dur=6.5m)
 
-2025-01-03 ~ XXXX-XX-XX [mite](https://r.qydysky.org/bili/?ref=221/mite/)
+2025-01-03 ~ XXXX-XX-XX [MC mite](https://r.qydysky.org/bili/?ref=221/mite/)
 
+精彩切片：无
