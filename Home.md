@@ -7,6 +7,11 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
+2025-06-02 ~ XXXX-XX-XX [泡姆泡姆](https://r.qydysky.org/bili/?ref=221/paopao/)
+
+精彩切片：
+
+
 2025-04-14 ~ 2025-04-22 [MC 脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
 
 精彩切片：
