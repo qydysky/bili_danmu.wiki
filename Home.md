@@ -9,12 +9,18 @@
 
 2025-06-02 ~ XXXX-XX-XX [泡姆泡姆](https://r.qydysky.org/bili/?ref=221/paopao/)
 
-精彩切片：
+[是奶茶，QQ关了](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-18_32_28-92613-10000-81988d-1xn&format=flv&st=48.8m&dur=1.2m)
+[幼教屠宰论](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-19_32_28-92613-10000-81988d-3z1&format=flv&st=19.8m&dur=1.2m)
+[好厚的血啊老陆](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-19_32_28-92613-10000-81988d-3z1&format=flv&st=45.8m&dur=1.2m)
+[我寻思走也没问题](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=0.8m&dur=1.2m)
+[你犯了杀头的罪、太痛苦了](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=19.8m&dur=9.2m)
+[嘀](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=41.8m&dur=1.2m)
+[卧槽盒](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-21_32_29-92613-10000-81988d-2er&format=flv&st=12.8m&dur=1.2m)
+[大胆](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-21_32_29-92613-10000-81988d-2er&format=flv&st=28.8m&dur=1.2m)
 
 
 2025-04-14 ~ 2025-04-22 [MC 脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
 
-精彩切片：
 [愚人节视频成真了](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-20_17_02-92613-10000-9d9730-6s5&format=mp4&st=7.5m&dur=10.5m)
 [做人的小曲](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-21_17_02-92613-10000-9d9730-4wh&format=mp4&st=18.5m&dur=1.5m)
 [快闪开我按错了](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_14-21_17_02-92613-10000-9d9730-4wh&format=mp4&st=24.5m&dur=5.5m)
