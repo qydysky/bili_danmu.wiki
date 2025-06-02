@@ -36,5 +36,3 @@
 [被榨干了♥️](https://r.qydysky.org/bili/player/?ref=221/cgz/2025_04_20-22_05_43-92613-10000-9d9730-tc2&format=mp4&st=4.5m&dur=6.5m)
 
 2025-01-03 ~ XXXX-XX-XX [MC mite](https://r.qydysky.org/bili/?ref=221/mite/)
-
-精彩切片：无
