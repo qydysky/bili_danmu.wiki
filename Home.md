@@ -13,7 +13,7 @@
 [幼教屠宰论](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-19_32_28-92613-10000-81988d-3z1&format=flv&st=19.8m&dur=1.2m)
 [好厚的血啊老陆](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-19_32_28-92613-10000-81988d-3z1&format=flv&st=45.8m&dur=1.2m)
 [我寻思走也没问题](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=0.8m&dur=1.2m)
-[你犯了杀头的罪、太痛苦了](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=19.8m&dur=9.2m)
+[你犯了杀头的罪](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=19.8m&dur=2.2m)
 [嘀](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=41.8m&dur=1.2m)
 [卧槽盒](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-21_32_29-92613-10000-81988d-2er&format=flv&st=12.8m&dur=1.2m)
 [大胆](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-21_32_29-92613-10000-81988d-2er&format=flv&st=28.8m&dur=1.2m)
