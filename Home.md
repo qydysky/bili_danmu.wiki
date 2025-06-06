@@ -7,7 +7,7 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
-2025-06-02 ~ XXXX-XX-XX [泡姆泡姆](https://r.qydysky.org/bili/?ref=221/paopao/)
+2025-06-02 ~ 2025-06-06 [泡姆泡姆](https://r.qydysky.org/bili/?ref=221/paopao/)
 
 [是奶茶，QQ关了](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-18_32_28-92613-10000-81988d-1xn&format=flv&st=48.8m&dur=1.2m)
 [幼教屠宰论](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-19_32_28-92613-10000-81988d-3z1&format=flv&st=19.8m&dur=1.2m)
@@ -17,7 +17,7 @@
 [嘀](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-20_32_29-92613-10000-81988d-kfz&format=flv&st=41.8m&dur=1.2m)
 [卧槽盒](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-21_32_29-92613-10000-81988d-2er&format=flv&st=12.8m&dur=1.2m)
 [大胆](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_02-21_32_29-92613-10000-81988d-2er&format=flv&st=28.8m&dur=1.2m)
-
+[发生什么事了](https://r.qydysky.org/bili/player/?ref=221/paopao/2025_06_06-19_43_59-92613-10000-8b3eb6-1h3&format=mp4&st=19.8m&dur=2.2m)
 
 2025-04-14 ~ 2025-04-22 [MC 脆骨症](https://r.qydysky.org/bili/?ref=221/cgz/)
 
