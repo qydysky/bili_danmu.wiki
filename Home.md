@@ -7,6 +7,9 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
+2025-08-12 ~ XXXX-XX-XX [andyAndLeyley](https://r.qydysky.org/bili/?ref=221/andy_and_leyley/)
+
+
 2025-06-26 ~ 2025-06-26 [PEAK](https://r.qydysky.org/bili/?ref=221/peak/)
 
 [小。。烤鱼](https://r.qydysky.org/bili/player/?ref=221/peak/2025_06_26-19_02_18-92613-10000-8f91d0-hlr&format=mp4&st=47.8m&dur=1.2m)
