@@ -7,8 +7,19 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
-2025-08-12 ~ XXXX-XX-XX [andyAndLeyley](https://r.qydysky.org/bili/?ref=221/andy_and_leyley/)
+2025-08-12 ~ XXXX-XX-XX [AndyAndLeyley](https://r.qydysky.org/bili/?ref=221/andy_and_leyley/)
 
+[念念不忘酸奶糕](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_12-22_33_11-92613-10000-aa8098-bhh&format=mp4&st=17.8m&dur=2.2m)
+[欧尼酱！欧尼酱！](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_12-22_33_11-92613-10000-aa8098-bhh&format=mp4&st=43.8m&dur=1.2m)
+[先吃饭先洗澡还是先。。](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_12-23_33_11-92613-10000-aa8098-o64&format=mp4&st=40.8m&dur=1.2m)
+[我想玩弄我自己](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_13-00_33_12-92613-10000-aa8098-9eo&format=mp4&st=39.8m&dur=2.2m)
+[上转转卖二手](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_13-01_33_12-92613-10000-aa8098-qbr&format=mp4&st=12.8m&dur=3.2m)
+[家里人做的饭](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_13-01_33_12-92613-10000-aa8098-qbr&format=mp4&st=16.8m&dur=1.2m)
+[联机春梦](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_13-01_33_12-92613-10000-aa8098-qbr&format=mp4&st=45.8m&dur=2.2m)
+[神人恶魔](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_13-20_59_13-92613-10000-e434ce-ufy&format=mp4&st=34.8m&dur=1.2m)
+[家庭传承](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_13-20_59_13-92613-10000-e434ce-ufy&format=mp4&st=39.8m&dur=1.2m)
+[神人世界](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_14-21_32_17-92613-10000-e434ce-tno&format=mp4&st=3.8m&dur=1.2m)
+[恶魔挑挑拣拣](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_14-21_32_17-92613-10000-e434ce-tno&format=mp4&st=20.8m&dur=3.2m)
 
 2025-06-26 ~ 2025-06-26 [PEAK](https://r.qydysky.org/bili/?ref=221/peak/)
 
