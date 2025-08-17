@@ -7,7 +7,7 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
-2025-08-12 ~ XXXX-XX-XX [AndyAndLeyley](https://r.qydysky.org/bili/?ref=221/andy_and_leyley/)
+2025-08-12 ~ 2025-08-16 [安迪和莉莉的棺材](https://r.qydysky.org/bili/?ref=221/andy_and_leyley/)
 
 [念念不忘酸奶糕](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_12-22_33_11-92613-10000-aa8098-bhh&format=mp4&st=17.8m&dur=2.2m)
 [欧尼酱！欧尼酱！](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_12-22_33_11-92613-10000-aa8098-bhh&format=mp4&st=43.8m&dur=1.2m)
