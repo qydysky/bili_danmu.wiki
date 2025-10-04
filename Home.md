@@ -7,6 +7,8 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
+2025-10-03 ~ XXXX-XX-XX [灾后恢复师](https://r.qydysky.org/bili/?ref=221/roadcraft/)
+
 2025-09-04 ~ 2025-09-10 [空洞骑士-丝之歌](https://r.qydysky.org/bili/?ref=221/silksong/)
 
 [让主播先买](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_04-22_17_04-92613-10000-ca8301-os3&format=mp4&st=6.5m&dur=1.5m)
