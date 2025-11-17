@@ -13,22 +13,6 @@
 
 2025-09-04 ~ 2025-09-10 [空洞骑士-丝之歌](https://r.qydysky.org/bili/?ref=221/silksong/)
 
-[让主播先买](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_04-22_17_04-92613-10000-ca8301-os3&format=mp4&st=6.5m&dur=1.5m)
-[宫崎英高都没那么做](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_05-00_17_05-92613-10000-ca8301-7ep&format=mp4&st=25.5m&dur=1.5m)
-[仿生小肉包](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_06-00_23_26-92613-10000-5788e7-fum&format=mp4&st=2.5m&dur=2.5m)
-[哇哇哇](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_06-19_17_55-92613-10000-5788e7-3bv&format=mp4&st=20.5m&dur=1.5m)
-[经典烤鱼笑话](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_06-19_17_55-92613-10000-5788e7-3bv&format=mp4&st=50.5m&dur=1.5m)
-[近期游戏杂谈](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_06-23_17_55-92613-10000-5788e7-q1s&format=mp4&st=35.5m&dur=3.5m)
-[看待差评杂谈](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_07-20_24_42-92613-10000-5788e7-r7g&format=mp4&st=55.5m&dur=4.5m)
-[这回不好意思说了](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_08-20_36_22-92613-10000-5788e7-5it&format=mp4&st=22.5m&dur=1.5m)
-[图穷匕见](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_09-19_37_12-92613-10000-a412b4-d35&format=mp4&st=33.5m&dur=3.5m)
-[地下冒出了黑丝](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_09-19_37_12-92613-10000-a412b4-d35&format=mp4&st=43.5m&dur=1.5m)
-[跳*节](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_09-20_37_12-92613-10000-a412b4-ey0&format=mp4&st=15.5m&dur=2.5m)
-[小骑士的问题是没有问题](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_09-22_37_13-92613-10000-a412b4-l0l&format=mp4&st=11.5m&dur=2.5m)
-[女巫纹章不是最猛的](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_09-22_37_13-92613-10000-a412b4-l0l&format=mp4&st=16.5m&dur=2.5m)
-[我不行了这个kinoko太重](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_10-21_30_42-92613-10000-30f93f-mty&format=mp4&st=8.5m&dur=4.5m)
-[100%(pgn9.5)](https://r.qydysky.org/bili/player/?ref=221/silksong/2025_09_10-21_30_42-92613-10000-30f93f-mty&format=mp4&st=13.5m&dur=3.5m)
-
 2025-08-12 ~ 2025-08-15 [安迪和莉莉的棺材](https://r.qydysky.org/bili/?ref=221/andy_and_leyley/)
 
 [念念不忘酸奶糕](https://r.qydysky.org/bili/player/?ref=221/andy_and_leyley/2025_08_12-22_33_11-92613-10000-aa8098-bhh&format=mp4&st=17.8m&dur=2.2m)
