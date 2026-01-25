@@ -7,7 +7,7 @@
 
 下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
 
-2026-01-12 ~ XXXX-XX-XX [瓦哩师徒杯](https://r.qydysky.org/bili/?ref=221/vali/)
+2026-01-12 ~ 2026-01-25 [瓦哩师徒杯](https://r.qydysky.org/bili/?ref=221/vali/)
 
 2025-12-31 ~ 2026-01-01 [跨年杂谈](https://r.qydysky.org/bili/?ref=221/2025/)
 
