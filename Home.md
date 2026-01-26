@@ -5,7 +5,14 @@
 
 ### 长期保存列表
 
-下述列表使用了[自定义路径](https://github.com/qydysky/bili_danmu/blob/b18040521d97542d16d120d14a1a648e98985da2/README.md?plain=1#L769-L777)功能对录播进行长期保存
+下述列表使用了
+- [直播流回放Web服务](https://github.com/qydysky/bili_danmu#%E7%9B%B4%E6%92%AD%E6%B5%81%E5%9B%9E%E6%94%BEweb%E6%9C%8D%E5%8A%A1)
+- [流保存、弹幕ass、弹幕回放文件](https://github.com/qydysky/bili_danmu#%E6%B5%81%E4%BF%9D%E5%AD%98%E5%BC%B9%E5%B9%95ass%E5%BC%B9%E5%B9%95%E5%9B%9E%E6%94%BE%E6%96%87%E4%BB%B6)
+- [直播回放显示表情](https://github.com/qydysky/bili_danmu#%E7%9B%B4%E6%92%AD%E5%9B%9E%E6%94%BE%E6%98%BE%E7%A4%BA%E8%A1%A8%E6%83%85)
+- [获取视频切片](https://github.com/qydysky/bili_danmu#%E8%8E%B7%E5%8F%96%E8%A7%86%E9%A2%91%E5%88%87%E7%89%87)
+- [节目单](https://github.com/qydysky/bili_danmu#%E8%8A%82%E7%9B%AE%E5%8D%95)
+
+功能对录播进行长期保存
 
 2026-01-12 ~ 2026-01-25 [bili活动-瓦哩师徒杯S2](https://r.qydysky.org/bili/?ref=221/vali/)
 
