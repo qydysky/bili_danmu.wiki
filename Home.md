@@ -14,6 +14,8 @@
 
 功能对录播进行长期保存
 
+2026-03-24 ~ XXXX-XX-XX [迷魅狩猎](https://r.qydysky.org/bili/?ref=221/mimesis/)
+
 2026-02-16 ~ 2026-02-17 [2026春节联动](https://r.qydysky.org/bili/?ref=221/2026chunjie/)
 
 2026-01-12 ~ 2026-01-25 [bili活动-瓦哩师徒杯S2](https://r.qydysky.org/bili/?ref=221/vali/)
