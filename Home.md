@@ -14,7 +14,7 @@
 
 功能对录播进行长期保存
 
-2026-03-31 ~ XXXX-XX-XX [scrm line](https://r.qydysky.org/bili/?ref=221/scrmline/)
+2026-03-31 ~ XXXX-XX-XX [scam line](https://r.qydysky.org/bili/?ref=221/scamline/)
 
 2026-03-24 ~ XXXX-XX-XX [迷魅狩猎](https://r.qydysky.org/bili/?ref=221/mimesis/)
 
