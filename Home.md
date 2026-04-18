@@ -14,7 +14,9 @@
 
 功能对录播进行长期保存
 
-2026-04-07 ~ XXXX-XX-XX [MC 勇者之章Ⅲ](https://r.qydysky.org/bili/?ref=221/mc_cy3/)
+2026-04-19 ~ XXXX-XX-XX [空洞骑士](https://r.qydysky.org/bili/?ref=221/hollowKnight/)
+
+2026-04-07 ~ 2026-04-18 [MC 勇者之章Ⅲ](https://r.qydysky.org/bili/?ref=221/mc_cy3/)
 
 2026-03-31 ~ 2026-04-06 [scam line](https://r.qydysky.org/bili/?ref=221/scamline/)
 
