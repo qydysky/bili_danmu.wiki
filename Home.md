@@ -16,9 +16,9 @@
 
 2026-04-07 ~ XXXX-XX-XX [MC 勇者之章Ⅲ](https://r.qydysky.org/bili/?ref=221/mc_cy3/)
 
-2026-03-31 ~ XXXX-XX-XX [scam line](https://r.qydysky.org/bili/?ref=221/scamline/)
+2026-03-31 ~ 2026-04-06 [scam line](https://r.qydysky.org/bili/?ref=221/scamline/)
 
-2026-03-24 ~ XXXX-XX-XX [迷魅狩猎](https://r.qydysky.org/bili/?ref=221/mimesis/)
+2026-03-24 ~ 2026-03-30 [迷魅狩猎](https://r.qydysky.org/bili/?ref=221/mimesis/)
 
 2026-02-16 ~ 2026-02-17 [2026春节联动](https://r.qydysky.org/bili/?ref=221/2026chunjie/)
 
