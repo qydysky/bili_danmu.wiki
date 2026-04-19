@@ -32,7 +32,7 @@
 
 2025-10-11 ~ 2025-10-13 [bili活动-游戏超链接](https://r.qydysky.org/bili/?ref=221/bililink/)
 
-2025-10-03 ~ XXXX-XX-XX [灾后恢复师](https://r.qydysky.org/bili/?ref=221/roadcraft/)
+2025-10-03 ~ 2025-10-06 [灾后恢复师](https://r.qydysky.org/bili/?ref=221/roadcraft/)
 
 2025-09-04 ~ 2025-09-10 [空洞骑士-丝之歌](https://r.qydysky.org/bili/?ref=221/silksong/)
 
