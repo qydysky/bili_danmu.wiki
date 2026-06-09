@@ -14,6 +14,8 @@
 
 功能对录播进行长期保存
 
+2026-06-10 ~ XXXX-XX-XX [SAND: Raiders of Sophie](https://r.qydysky.org/bili/?ref=221/sand/)
+
 2026-04-19 ~ 2026-04-21 [空洞骑士](https://r.qydysky.org/bili/?ref=221/hollowKnight/)
 
 2026-04-07 ~ 2026-04-18 [MC 勇者之章Ⅲ](https://r.qydysky.org/bili/?ref=221/mc_cy3/)
