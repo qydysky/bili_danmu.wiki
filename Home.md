@@ -3,6 +3,11 @@
 [![少年Pi的直播回放](https://img.shields.io/website?up_message=%E5%9C%A8%E7%BA%BF&down_message=%E7%A6%BB%E7%BA%BF&url=http%3A%2F%2F8.134.76.53%3A8080%2Fweb%2F&label=%E5%B0%91%E5%B9%B4Pi%E7%9A%84%E7%9B%B4%E6%92%AD%E5%9B%9E%E6%94%BE)](https://r.qydysky.org/bili)
 [![Static Badge](https://img.shields.io/badge/%E5%B0%91%E5%B9%B4Pi%E7%9A%84%E7%9B%B4%E6%92%AD%E5%9B%9E%E6%94%BEipv6-green)](http://bilirec.qydysky.org:10000/web/)
 
+### 订阅直播间消息
+使用`指定房间回调`功能，通过WxPusher订阅92613开播、下播、标题切换消息
+
+![wxpusher](https://wxpusher.zjiecode.com/api/qrcode/1xkHm5xCzjhsKxZkLpvKzycUiTrudUZn57YAllX1EvSI3osh3C1qoeAB4EBjdwBT.jpg)
+
 ### 长期保存列表
 
 下述列表使用了
