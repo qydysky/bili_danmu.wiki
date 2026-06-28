@@ -21,7 +21,7 @@
 
 2026-06-25 ~ XXXX-XX-XX [bili活动-瓦哩师徒杯S3](https://r.qydysky.org/bili/?ref=221/vali3/)
 
-2026-06-10 ~ XXXX-XX-XX [SAND: Raiders of Sophie](https://r.qydysky.org/bili/?ref=221/sand/)
+2026-06-10 ~ 2026-06-23 [SAND: Raiders of Sophie](https://r.qydysky.org/bili/?ref=221/sand/)
 
 2026-04-19 ~ 2026-04-21 [空洞骑士](https://r.qydysky.org/bili/?ref=221/hollowKnight/)
 
