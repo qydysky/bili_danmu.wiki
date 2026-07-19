@@ -19,7 +19,7 @@
 
 功能对录播进行长期保存
 
-2026-06-25 ~ XXXX-XX-XX [bili活动-瓦哩师徒杯S3](https://r.qydysky.org/bili/?ref=221/vali3/)
+2026-06-25 ~ 2026-07-14 [bili活动-瓦哩师徒杯S3](https://r.qydysky.org/bili/?ref=221/vali3/)
 
 2026-06-10 ~ 2026-06-23 [SAND: Raiders of Sophie](https://r.qydysky.org/bili/?ref=221/sand/)
 
