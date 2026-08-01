@@ -19,6 +19,8 @@
 
 功能对录播进行长期保存
 
+2026-07-29 ~ XXXX-XX-XX [静谧田园](https://r.qydysky.org/bili/?ref=221/Village_in_the_Shade/)
+
 2026-06-25 ~ 2026-07-14 [bili活动-瓦哩师徒杯S3](https://r.qydysky.org/bili/?ref=221/vali3/)
 
 2026-06-10 ~ 2026-06-23 [SAND: Raiders of Sophie](https://r.qydysky.org/bili/?ref=221/sand/)
