@@ -19,6 +19,8 @@
 
 功能对录播进行长期保存
 
+2026-09-28 ~ XXXX-XX-XX [英灵神殿](https://r.qydysky.org/bili/?ref=221/valheim/)
+
 2026-07-29 ~ 2026-08-17 [静谧田园](https://r.qydysky.org/bili/?ref=221/Village_in_the_Shade/)
 
 2026-06-25 ~ 2026-07-14 [bili活动-瓦哩师徒杯S3](https://r.qydysky.org/bili/?ref=221/vali3/)
