@@ -19,7 +19,7 @@
 
 功能对录播进行长期保存
 
-2026-09-28 ~ XXXX-XX-XX [英灵神殿](https://r.qydysky.org/bili/?ref=221/valheim/)
+2026-10-18 ~ XXXX-XX-XX [日本拉面模拟器](https://r.qydysky.org/bili/?ref=221/japanRaSimu/)
 
 2026-07-29 ~ 2026-08-17 [静谧田园](https://r.qydysky.org/bili/?ref=221/Village_in_the_Shade/)
 
