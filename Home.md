@@ -19,6 +19,8 @@
 
 功能对录播进行长期保存
 
+2026-12-15 ~ 2027-XX-XX [bili活动-瓦哩师徒杯S4](https://r.qydysky.org/bili/?ref=221/vali4/)
+
 2026-10-18 ~ 2026-10-20 [日本拉面模拟器](https://r.qydysky.org/bili/?ref=221/japanRaSimu/)
 
 2026-07-29 ~ 2026-08-17 [静谧田园](https://r.qydysky.org/bili/?ref=221/Village_in_the_Shade/)
